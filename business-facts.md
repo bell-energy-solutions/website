@@ -7,7 +7,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 - Name: Bell Energy Solutions
 - Owner / contact person: Caleb
 - Web address: bellenergysolutions.com
-- Phone: 971-340-7390
+- Phone: 509-903-6458 (work phone; owner, 2026-12-03; replaces 971-340-7390)
 - Email (website and contact form messages): caleb@bellenergysolutions.com
 - Address: no office; do not show a street address
 - Hours: Monday–Friday, 8 am–5 pm; by appointment only; closed on holidays
