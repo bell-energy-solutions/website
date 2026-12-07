@@ -43,6 +43,15 @@ for (const path of pages) {
   });
 }
 
+test('llms.txt summary is served and names the business', async ({ request }) => {
+  const res = await request.get('/llms.txt');
+  expect(res.status()).toBe(200);
+  expect(res.headers()['content-type']).toContain('text/plain');
+  const text = await res.text();
+  expect(text).toContain('# Bell Energy Solutions');
+  expect(text).toContain('## Credentials');
+});
+
 test('404 page returns a page with a way back', async ({ page }) => {
   await page.goto('/this-page-does-not-exist/');
   await expect(page.locator('h1')).toHaveText('Page not found');

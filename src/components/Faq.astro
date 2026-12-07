@@ -1,0 +1,37 @@
+---
+// Common questions for a page: the visible Q&A plus matching FAQPage structured data,
+// so search engines and AI assistants can quote the answers. Questions live in src/data/faqs.ts.
+import { business } from '../data/business';
+import type { Faq } from '../data/faqs';
+
+interface Props {
+  faqs: Faq[];
+}
+
+const { faqs } = Astro.props;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  about: { '@type': 'HomeAndConstructionBusiness', '@id': `${business.url}/#business`, name: business.name, url: business.url },
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+<section class="section faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <h2 id="faq-heading">Common questions</h2>
+    <div class="faq-list">
+      {faqs.map((f) => (
+        <div class="faq-item">
+          <h3>{f.q}</h3>
+          <p>{f.a}{f.more && <> <a href={f.more.href}>{f.more.label}</a></>}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />
