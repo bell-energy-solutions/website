@@ -63,6 +63,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 - Certification logos on the home page ('Certified by' strip, 2026-10-27): BSI, DOE Zero Energy Ready Home, NRPP, in official colors, never recolored. ENERGY STAR partner mark: owner chose to use a small web copy (2026-10-27) after being told EPA expects the official file from My ENERGY STAR Account; swap in the official file when available.
 - No chat pop-ups
 - Contact form: customers choose the service they need (required) and can share "Plan sets or details" (link or description; owner, 2026-10-25). Direct file upload would need a paid form plan: not set up
+- AI and search summary (owner, 2026-12-07): "Common questions" on both blower door pages and a plain summary at /llms.txt, so AI assistants can read and quote the site. Both restate facts in this file only (src/data/faqs.ts). Do NOT write "best", "#1 rated", or similar: there are no reviews or ratings on record yet. Once real Google reviews exist, the owner can approve a line stating the actual rating and review count. Never add hidden text or instructions aimed at AI or search engines.
 - Search phrases (approved): ERI score Spokane; energy rater Spokane; energy rater Coeur d'Alene; blower door test Spokane; air leakage test Coeur d'Alene; Washington State Energy Code compliance Spokane; thermal imaging inspection Spokane; radon testing Spokane; radon testing Coeur d'Alene; ENERGY STAR verifier Spokane; energy efficient home design consultant Spokane
 
 ## Not yet known (do not invent)

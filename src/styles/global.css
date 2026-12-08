@@ -177,6 +177,13 @@ p { margin: 0 0 1em; }
   .certified-logos img { height: 64px; }
 }
 
+/* Common questions (service pages) */
+.faq { padding-top: 0; }
+.faq-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; }
+.faq-item { border-top: 1px solid var(--line); padding: 22px 0; }
+.faq-item p { color: var(--muted); margin: 0; }
+@media (max-width: 760px) { .faq-list { grid-template-columns: 1fr; } }
+
 /* Contact form */
 .contact-form { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--red); border-radius: var(--radius); padding: 24px; }
 .field { margin: 0 0 18px; }

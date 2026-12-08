@@ -2,6 +2,8 @@
 import Service from '../../layouts/Service.astro';
 import { serviceArea, business } from '../../data/business';
 import frames from '../../assets/photos/retrotec-blower-door-frames.jpg';
+import Faq from '../../components/Faq.astro';
+import { residentialFaqs } from '../../data/faqs';
 ---
 <Service
   slug="blower-door-testing"
@@ -31,4 +33,6 @@ import frames from '../../assets/photos/retrotec-blower-door-frames.jpg';
     <div><dt>Area</dt><dd>{serviceArea.line}</dd></div>
     <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
   </dl>
+
+  <Faq slot="faq" faqs={residentialFaqs} />
 </Service>
