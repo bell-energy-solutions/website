@@ -1,8 +1,8 @@
 ---
 import '../styles/global.css';
-import LogoMark from '../components/LogoMark.astro';
+import { Image, getImage } from 'astro:assets';
+import logo from '../assets/logos/bell-energy-solutions-logo.png';
 import BusinessSchema from '../components/BusinessSchema.astro';
-import { getImage } from 'astro:assets';
 import heroPhoto from '../assets/photos/blower-door-two-fan-setup.jpg';
 import { business, credentials, services } from '../data/business';
 
@@ -51,15 +51,16 @@ const isCurrent = (href: string) => {
     <meta property="og:image:alt" content="Two blower door fans set up in a doorway during an air leakage test" />
     <meta name="twitter:card" content="summary_large_image" />
     {path === '/' && <BusinessSchema />}
-    <meta name="theme-color" content="#0a2152" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href="/"><LogoMark size={40} class="brand-logo" />{business.name}</a>
+        <a class="brand" href="/"><Image src={logo} alt={business.name} height={56} widths={[156, 312]} sizes="156px" class="brand-logo" loading="eager" /></a>
         <nav class="nav" id="site-nav" aria-label="Main">
           {nav.map((item) => (
             <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
@@ -96,7 +97,7 @@ const isCurrent = (href: string) => {
       <div class="container">
         <div class="footer-grid">
           <div>
-            <h3>{business.name}</h3>
+            <Image src={logo} alt={business.name} width={260} widths={[260, 520]} sizes="260px" class="footer-logo" />
             <p>Helping people design comfortable, long-lasting homes through consulting, design, and third-party testing. Commercial blower door testing, too.</p>
             <p><a href={business.phoneHref}>{business.phone}</a><br /><a href={`mailto:${business.email}`}>{business.email}</a></p>
           </div>
