@@ -47,5 +47,9 @@ ${qa(commercialFaqs)}
 - [Contact](${url('/contact/')})
 `;
 
+// The host serves .txt files without a charset, so keep the file plain ASCII:
+// an en dash (as in the hours) could otherwise show up as stray characters.
+const ascii = (text: string) => text.replaceAll('–', '-');
+
 export const GET: APIRoute = () =>
-  new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  new Response(ascii(body), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

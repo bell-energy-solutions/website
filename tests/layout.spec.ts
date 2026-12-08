@@ -50,6 +50,8 @@ test('llms.txt summary is served and names the business', async ({ request }) =>
   const text = await res.text();
   expect(text).toContain('# Bell Energy Solutions');
   expect(text).toContain('## Credentials');
+  // Plain ASCII only, so it reads correctly even when served without a charset.
+  expect(text).not.toMatch(/[^\x00-\x7F]/);
 });
 
 test('404 page returns a page with a way back', async ({ page }) => {
