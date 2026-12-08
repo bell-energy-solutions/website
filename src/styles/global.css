@@ -1,10 +1,10 @@
 :root {
   --red: #d61f2c;
   --red-dark: #a8121d;
-  --navy: #0f3c8a;
-  --navy-deep: #0a2152;
-  --blue-light: #2f7be5;
-  --blue-wash: #e7effc;
+  --navy: #1651d5;
+  --navy-deep: #0b286a;
+  --blue-light: #1058f8;
+  --blue-wash: #e6edfc;
   --ink: #16202b;
   --muted: #4f5b67;
   --line: #dde2e8;
@@ -134,11 +134,11 @@ p { margin: 0 0 1em; }
 
 /* Photo slots (placeholders until the owner supplies photos) */
 .photo-slot { aspect-ratio: 4 / 3; border-radius: var(--radius); background:
-  linear-gradient(135deg, rgba(15,60,138,0.94), rgba(10,33,82,0.97)),
+  linear-gradient(135deg, rgba(22,81,213,0.94), rgba(11,40,106,0.97)),
   repeating-linear-gradient(45deg, rgba(255,255,255,0.06) 0 12px, transparent 12px 24px);
   position: relative; overflow: hidden; }
 .photo-slot::before { content: ""; position: absolute; inset: 18% 22%; border: 2px solid rgba(255,255,255,0.2); }
-.photo-slot::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 18%; height: 30%; background: linear-gradient(160deg, transparent 50%, rgba(214,31,44,0.6) 50%), linear-gradient(200deg, transparent 55%, rgba(47,123,229,0.55) 55%); }
+.photo-slot::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 18%; height: 30%; background: linear-gradient(160deg, transparent 50%, rgba(214,31,44,0.6) 50%), linear-gradient(200deg, transparent 55%, rgba(16,88,248,0.55) 55%); }
 .photo-slot.wide { aspect-ratio: 16 / 9; }
 .hero .photo-slot, .hero .photo { box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
 
