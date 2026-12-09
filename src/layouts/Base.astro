@@ -3,7 +3,7 @@ import '../styles/global.css';
 import { Image, getImage } from 'astro:assets';
 import logo from '../assets/logos/bell-energy-solutions-logo.png';
 import BusinessSchema from '../components/BusinessSchema.astro';
-import heroPhoto from '../assets/photos/blower-door-two-fan-setup.jpg';
+import heroPhoto from '../assets/photos/blower-door-single-fan-doorway.jpg';
 import { business, credentials, services } from '../data/business';
 
 // Social-share preview image (link previews in texts, Facebook, LinkedIn).
@@ -48,7 +48,7 @@ const isCurrent = (href: string) => {
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL(ogImage.src, Astro.site).href} />
-    <meta property="og:image:alt" content="Two blower door fans set up in a doorway during an air leakage test" />
+    <meta property="og:image:alt" content="A blower door fan set up in a doorway during an air leakage test" />
     <meta name="twitter:card" content="summary_large_image" />
     {path === '/' && <BusinessSchema />}
     <meta name="theme-color" content="#000000" />
