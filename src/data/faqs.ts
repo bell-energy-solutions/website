@@ -13,33 +13,33 @@ const list = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
 const [washington, idaho] = serviceArea.regions;
 const retrotec = credentials.find((c) => c.includes('Retrotec'));
 const otherCredentials = credentials.filter((c) => c !== retrotec);
-const noPrices = `We don't list prices. ${business.quoteLine}`;
+const noPrices = "We don't list prices on the site. Call or send a message and we'll give you a quote.";
 
 export const residentialFaqs: Faq[] = [
   {
     q: 'Who does blower door testing in Spokane?',
-    a: `We do. We're a Spokane-based company providing third-party blower door (air leakage) testing for homes and commercial buildings across ${serviceArea.summary}.`,
+    a: `We do. We're based in Spokane and run third-party blower door (air leakage) tests on homes and commercial buildings across ${serviceArea.summary}.`,
   },
   {
     q: 'What areas do you serve?',
-    a: `${serviceArea.summary}. That includes ${list.format(washington.towns)} in Washington, and ${list.format(idaho.towns)} in Idaho.`,
+    a: `${serviceArea.summary}. That includes ${list.format(washington.towns)} in Washington, and ${list.format(idaho.towns)} in Idaho. If your town isn't on the list, ask.`,
     more: { href: '/service-area/', label: 'See the service area' },
   },
   {
     q: 'What does a blower door test measure?',
-    a: 'How much air a building leaks. A fan sealed into an exterior doorway holds the building at a set pressure difference, typically 50 pascals, and the airflow needed to hold that pressure shows how leaky the building envelope is. Results are commonly reported as CFM50 (airflow at 50 Pa) and ACH50 (air changes per hour at 50 Pa).',
+    a: 'How much air the building leaks. We seal a fan into an exterior doorway, hold the building at a set pressure difference (typically 50 pascals), and measure the airflow it takes to stay there. Results usually come as CFM50 (airflow at 50 Pa) and ACH50 (air changes per hour at 50 Pa).',
   },
   {
     q: 'Does the Washington State Energy Code require a blower door test?',
-    a: 'The Washington State Energy Code requires air leakage testing of new homes. We provide that test as a third party.',
+    a: 'For new homes, yes. The Washington State Energy Code requires air leakage testing of new homes, and we run that test as a third party.',
   },
   {
     q: 'What certifications do you hold?',
-    a: `${retrotec}. Our other credentials: ${otherCredentials.join('; ')}.`,
+    a: `We're ${retrotec}. Our other credentials: ${otherCredentials.join('; ')}.`,
   },
   {
     q: 'Can homeowners book a blower door test?',
-    a: 'Yes. Homeowners can book blower door testing, radon testing, and thermal imaging.',
+    a: "Yes. You don't have to be a builder. Homeowners can book blower door testing, radon testing, and thermal imaging.",
   },
   {
     q: 'How much does a blower door test cost?',
@@ -47,7 +47,7 @@ export const residentialFaqs: Faq[] = [
   },
   {
     q: 'How do I schedule a blower door test?',
-    a: `Call ${business.phone} or send us a message through the contact page. Hours are ${business.hours}, by appointment only.`,
+    a: `Call ${business.phone} or send a message through the contact page. We work ${business.hours}, by appointment.`,
     more: { href: '/contact/', label: 'Contact us' },
   },
 ];
@@ -55,23 +55,23 @@ export const residentialFaqs: Faq[] = [
 export const commercialFaqs: Faq[] = [
   {
     q: 'Who does commercial blower door testing in Spokane?',
-    a: `We do. We're a Spokane-based company providing third-party commercial blower door testing, including multi-fan setups, across ${serviceArea.summary}.`,
+    a: `We do. We're based in Spokane and test commercial buildings across ${serviceArea.summary}, including large ones that need a multi-fan setup.`,
   },
   {
     q: 'What is a multi-fan blower door test?',
-    a: 'Large buildings need more airflow than a single fan can deliver. A multi-fan setup runs several blower door fans together, controlled as one system, to reach the target test pressure on bigger building envelopes.',
+    a: "It's a test that uses several blower door fans at once, controlled as one system. Large buildings need more airflow than one fan can deliver.",
   },
   {
     q: 'Can you help our project meet the Washington State Energy Code?',
-    a: 'Yes. We help builders, architects, and engineering firms achieve the Washington State Energy Code on commercial projects with third-party blower door testing.',
+    a: 'Yes. We work with builders, architects, and engineering firms on commercial projects, and we run the blower door test as a third party to help you meet the Washington State Energy Code.',
   },
   {
     q: 'How are commercial blower door results reported?',
-    a: 'Commonly as airflow normalized to the building envelope area at a stated test pressure, so buildings of different sizes can be compared.',
+    a: 'Usually as airflow per unit of building envelope area at a stated test pressure, so buildings of different sizes can be compared.',
   },
   {
     q: 'What do you need to get started?',
-    a: `Your plan set or project details. Send them through the contact page or call ${business.phone}, and we'll talk through what your building needs.`,
+    a: `Your plan set or the project details. Send them through the contact page or call ${business.phone}, and we'll talk through what your building needs.`,
     more: { href: '/contact/', label: 'Contact us' },
   },
   {
@@ -80,7 +80,7 @@ export const commercialFaqs: Faq[] = [
   },
   {
     q: 'Do you also test homes?',
-    a: 'Yes. We provide third-party blower door testing for homes, for builders and homeowners.',
+    a: 'Yes. We run third-party blower door tests on homes, for builders and for homeowners.',
     more: { href: '/services/blower-door-testing/', label: 'Blower door testing for homes' },
   },
 ];

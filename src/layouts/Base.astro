@@ -82,8 +82,8 @@ const isCurrent = (href: string) => {
     <section class="cta-band" aria-label="Contact">
       <div class="container">
         <div>
-          <h2>Schedule testing or request a quote</h2>
-          <p>{business.hours}. {business.hoursNote}</p>
+          <h2>Want a quote or a spot on the schedule?</h2>
+          <p>Give us a call or send a message. We work {business.hours}, by appointment.</p>
         </div>
         <div class="btn-row">
           <a class="btn btn-light" href={business.phoneHref}>Call {business.phone}</a>
@@ -97,7 +97,7 @@ const isCurrent = (href: string) => {
         <div class="footer-grid">
           <div>
             <h3>{business.name}</h3>
-            <p>Helping people design comfortable, long-lasting homes through consulting, design, and third-party testing. Commercial blower door testing, too.</p>
+            <p>We help people design comfortable, long-lasting homes, then test the finished work as a third party. We test commercial buildings too.</p>
             <p><a href={business.phoneHref}>{business.phone}</a><br /><a href={`mailto:${business.email}`}>{business.email}</a></p>
           </div>
           <div>
