@@ -1,10 +1,10 @@
 :root {
   --red: #d61f2c;
   --red-dark: #a8121d;
-  --navy: #0f3c8a;
-  --navy-deep: #0a2152;
-  --blue-light: #2f7be5;
-  --blue-wash: #e7effc;
+  --navy: #1651d5;
+  --navy-deep: #0b286a;
+  --blue-light: #1058f8;
+  --blue-wash: #e6edfc;
   --ink: #16202b;
   --muted: #4f5b67;
   --line: #dde2e8;
@@ -49,11 +49,11 @@ p { margin: 0 0 1em; }
 .skip-link:focus { left: 8px; top: 8px; color: #fff; }
 
 /* Header */
-.site-header { background: var(--navy-deep); color: #fff; position: sticky; top: 0; z-index: 50; }
+.site-header { background: #000; color: #fff; position: sticky; top: 0; z-index: 50; }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
 .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: 0.01em; display: flex; align-items: center; gap: 10px; }
 .brand:hover { color: #fff; }
-.brand-logo { flex: 0 0 auto; }
+.brand-logo { flex: 0 0 auto; display: block; height: 56px; width: auto; }
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav a { color: #d9e2ec; text-decoration: none; padding: 10px 12px; border-radius: var(--radius); font-size: 0.95rem; font-weight: 600; }
 .nav a:hover, .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,0.08); }
@@ -61,7 +61,7 @@ p { margin: 0 0 1em; }
 .menu-toggle { display: none; }
 
 @media (max-width: 1060px) {
-  .nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: var(--navy-deep); flex-direction: column; align-items: stretch; padding: 8px 20px 16px; border-top: 1px solid rgba(255,255,255,0.1); }
+  .nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: #000; flex-direction: column; align-items: stretch; padding: 8px 20px 16px; border-top: 1px solid rgba(255,255,255,0.1); }
   .nav.open { display: flex; }
   .nav a { padding: 14px 8px; font-size: 1.05rem; }
   .menu-toggle { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: var(--radius); padding: 10px 14px; font: 600 0.95rem var(--font); cursor: pointer; min-height: 44px; }
@@ -134,11 +134,11 @@ p { margin: 0 0 1em; }
 
 /* Photo slots (placeholders until the owner supplies photos) */
 .photo-slot { aspect-ratio: 4 / 3; border-radius: var(--radius); background:
-  linear-gradient(135deg, rgba(15,60,138,0.94), rgba(10,33,82,0.97)),
+  linear-gradient(135deg, rgba(22,81,213,0.94), rgba(11,40,106,0.97)),
   repeating-linear-gradient(45deg, rgba(255,255,255,0.06) 0 12px, transparent 12px 24px);
   position: relative; overflow: hidden; }
 .photo-slot::before { content: ""; position: absolute; inset: 18% 22%; border: 2px solid rgba(255,255,255,0.2); }
-.photo-slot::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 18%; height: 30%; background: linear-gradient(160deg, transparent 50%, rgba(214,31,44,0.6) 50%), linear-gradient(200deg, transparent 55%, rgba(47,123,229,0.55) 55%); }
+.photo-slot::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 18%; height: 30%; background: linear-gradient(160deg, transparent 50%, rgba(214,31,44,0.6) 50%), linear-gradient(200deg, transparent 55%, rgba(16,88,248,0.55) 55%); }
 .photo-slot.wide { aspect-ratio: 16 / 9; }
 .hero .photo-slot, .hero .photo { box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
 
@@ -154,10 +154,11 @@ p { margin: 0 0 1em; }
 .cta-band .container { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 
 /* Footer */
-.site-footer { background: var(--navy-deep); color: #c3cfdb; padding: 48px 0 24px; font-size: 0.95rem; }
+.site-footer { background: #000; color: #c3cfdb; padding: 48px 0 24px; font-size: 0.95rem; }
 .site-footer a { color: #fff; }
 .site-footer h3 { color: #fff; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.08em; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 32px; }
+.footer-logo { display: block; width: 260px; max-width: 100%; height: auto; margin: 0 0 16px; }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid li { margin: 0 0 8px; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 32px; padding-top: 20px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.85rem; }
