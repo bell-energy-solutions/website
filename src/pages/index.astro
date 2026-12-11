@@ -3,25 +3,25 @@ import Base from '../layouts/Base.astro';
 import PhotoSlot from '../components/PhotoSlot.astro';
 import CertifiedBy from '../components/CertifiedBy.astro';
 import { business, credentials, services, serviceArea } from '../data/business';
-import twoFan from '../assets/photos/blower-door-two-fan-setup.jpg';
+import doorway from '../assets/photos/blower-door-single-fan-doorway.jpg';
 import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
 ---
 <Base
   title="Comfortable, Long-Lasting Homes | Bell Energy Solutions"
-  description="We help people design comfortable, long-lasting homes: consulting, design, and third-party testing. Spokane-based, serving Eastern WA and North Idaho."
+  description="We help people design comfortable, long-lasting homes, then test the finished work. Based in Spokane, serving Eastern Washington and North Idaho."
 >
   <section class="hero">
     <div class="container hero-grid">
       <div>
         <p class="eyebrow">Spokane-based · Eastern Washington &amp; North Idaho</p>
-        <h1>Comfortable, long-lasting homes, proven by testing</h1>
-        <p class="lead">We're here to help you design homes people love living in, and that last. We work with builders, architects, engineering firms, and home designers from consulting and design through third-party testing, and ERI scores show the results.</p>
+        <h1>Designing comfortable, <span style="white-space:nowrap">long-lasting</span> homes</h1>
+        <p class="lead">We work with builders, architects, engineering firms, and home designers while a house is still on paper. Once it's built, we test it, so nobody has to guess how it turned out.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href={business.phoneHref}>Call {business.phone}</a>
           <a class="btn btn-light" href="/contact/">Request a quote</a>
         </div>
       </div>
-      <PhotoSlot label="Hero: blower door test or job site" image={twoFan} alt="Two Retrotec blower door fans set up in an exterior doorway during an air leakage test" position="50% 62%" eager />
+      <PhotoSlot label="Hero: blower door test or job site" image={doorway} alt="A Retrotec blower door fan set up in an exterior doorway during an air leakage test" position="50% 45%" eager />
     </div>
   </section>
 
@@ -30,9 +30,9 @@ import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Services</p>
-        <h2>Consulting, design, and third-party testing</h2>
-        <p>Plan it right, test it, and prove it. We help with the design up front, verify the work with third-party testing, and show the results with ERI scores.</p>
+        <p class="eyebrow">What we do</p>
+        <h2>Design help up front, testing at the end</h2>
+        <p>Bring us in for one piece or for the whole job. We also produce ERI scores for projects that need one.</p>
       </div>
       <div class="grid-3">
         {services.map((s) => (
@@ -50,19 +50,19 @@ import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
   <section class="section section-alt">
     <div class="container grid-2">
       <div>
-        <h2>Credentials</h2>
+        <h2>Our credentials</h2>
         <ul class="checklist">
           {credentials.map((c) => <li>{c}</li>)}
         </ul>
       </div>
       <div>
         <p class="eyebrow">Who we work with</p>
-        <h2>Built for project teams</h2>
-        <p>We work with builders, architects, engineering firms, and home designers from design through testing, including Washington State Energy Code compliance for Washington projects.</p>
-        <p>Working on a commercial project? Our <a href="/services/commercial-blower-door-testing/">commercial blower door testing</a>, including multi-fan setups, helps you meet the Washington State Energy Code.</p>
-        <p>Homeowners can book blower door testing, radon testing, and thermal imaging.</p>
+        <h2>Builders, designers, and homeowners</h2>
+        <p>On the design and building side, we stay with a project from the first set of plans to the final test. If your project is in Washington, we can <a href="/services/energy-code-compliance/">help with the energy code</a> as well.</p>
+        <p>We also run <a href="/services/commercial-blower-door-testing/">commercial blower door tests</a>, with multi-fan setups for the larger buildings, to help you meet the Washington State Energy Code.</p>
+        <p>Homeowners can book a blower door test, a radon test, or thermal imaging directly.</p>
         <div class="callout">
-          <strong>Service area:</strong> {serviceArea.line}. <a href="/service-area/">See towns</a>
+          <strong>Where we work:</strong> {serviceArea.line}. <a href="/service-area/">See towns</a>
         </div>
       </div>
     </div>
@@ -73,7 +73,7 @@ import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
       <PhotoSlot label="Thermal image or testing equipment" wide image={frames} alt="Retrotec blower door frames with red SmartCloth panels" position="50% 52%" />
       <div>
         <p class="eyebrow">Scheduling</p>
-        <h2>By appointment</h2>
+        <h2>Hours and how to reach us</h2>
         <dl class="spec">
           <div><dt>Hours</dt><dd>{business.hours}</dd></div>
           <div><dt>Scheduling</dt><dd>{business.hoursNote}</dd></div>

@@ -3,7 +3,7 @@ import '../styles/global.css';
 import { Image, getImage } from 'astro:assets';
 import logo from '../assets/logos/bell-energy-solutions-logo.png';
 import BusinessSchema from '../components/BusinessSchema.astro';
-import heroPhoto from '../assets/photos/blower-door-two-fan-setup.jpg';
+import heroPhoto from '../assets/photos/blower-door-single-fan-doorway.jpg';
 import { business, credentials, services } from '../data/business';
 
 // Social-share preview image (link previews in texts, Facebook, LinkedIn).
@@ -48,7 +48,7 @@ const isCurrent = (href: string) => {
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL(ogImage.src, Astro.site).href} />
-    <meta property="og:image:alt" content="Two blower door fans set up in a doorway during an air leakage test" />
+    <meta property="og:image:alt" content="A blower door fan set up in a doorway during an air leakage test" />
     <meta name="twitter:card" content="summary_large_image" />
     {path === '/' && <BusinessSchema />}
     <meta name="theme-color" content="#000000" />
@@ -83,8 +83,8 @@ const isCurrent = (href: string) => {
     <section class="cta-band" aria-label="Contact">
       <div class="container">
         <div>
-          <h2>Schedule testing or request a quote</h2>
-          <p>{business.hours}. {business.hoursNote}</p>
+          <h2>Want a quote or a spot on the schedule?</h2>
+          <p>Give us a call or send a message. We work {business.hours}, by appointment.</p>
         </div>
         <div class="btn-row">
           <a class="btn btn-light" href={business.phoneHref}>Call {business.phone}</a>
@@ -98,7 +98,7 @@ const isCurrent = (href: string) => {
         <div class="footer-grid">
           <div>
             <Image src={logo} alt={business.name} width={260} widths={[260, 520]} sizes="260px" class="footer-logo" />
-            <p>Helping people design comfortable, long-lasting homes through consulting, design, and third-party testing. Commercial blower door testing, too.</p>
+            <p>We help people design comfortable, long-lasting homes, then test the finished work as a third party. We test commercial buildings too.</p>
             <p><a href={business.phoneHref}>{business.phone}</a><br /><a href={`mailto:${business.email}`}>{business.email}</a></p>
           </div>
           <div>

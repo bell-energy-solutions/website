@@ -51,13 +51,13 @@ const thankYouUrl = new URL(contactForm.thankYouPath, Astro.site).href;
   <div class="field">
     <label for="cf-plans">Plan sets or details <span class="optional">(optional)</span></label>
     <textarea id="cf-plans" name="plans_or_details" rows="4" aria-describedby="cf-plans-hint"></textarea>
-    <p class="field-hint" id="cf-plans-hint">Paste a link to your plan set (Google Drive, Dropbox, OneDrive, or similar), or list key details: square footage, number of stories, wall and roof assemblies, or which code path you're using. Have PDFs instead? Reply to our email with them attached.</p>
+    <p class="field-hint" id="cf-plans-hint">Paste a link to your plans if you have one (Google Drive, Dropbox, OneDrive, or similar). Otherwise give us the basics, like square footage, number of stories, wall and roof assemblies, or which code path you're on. You can also email us PDFs once we reply.</p>
   </div>
 
   <div class="field">
     <label for="cf-message">Message <span class="req" aria-hidden="true">*</span></label>
     <textarea id="cf-message" name="message" rows="5" required aria-describedby="cf-message-hint cf-message-err"></textarea>
-    <p class="field-hint" id="cf-message-hint">Project address or town, stage or timeline, and what you need.</p>
+    <p class="field-hint" id="cf-message-hint">Where the project is, how far along it is, and what you need from us.</p>
     <p class="field-error" id="cf-message-err" hidden>Please enter a message.</p>
   </div>
 
