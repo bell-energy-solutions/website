@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { Image, getImage } from 'astro:assets';
 import logo from '../assets/logos/bell-energy-solutions-logo.png';
+import headerLogo from '../assets/logos/bell-energy-solutions-logo-header.png';
 import BusinessSchema from '../components/BusinessSchema.astro';
 import heroPhoto from '../assets/photos/blower-door-single-fan-doorway.jpg';
 import { business, credentials, services } from '../data/business';
@@ -60,7 +61,7 @@ const isCurrent = (href: string) => {
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href="/"><Image src={logo} alt={business.name} height={56} widths={[156, 312]} sizes="156px" class="brand-logo" loading="eager" /></a>
+        <a class="brand" href="/"><Image src={headerLogo} alt={business.name} height={56} widths={[156, 312]} sizes="156px" class="brand-logo" loading="eager" /></a>
         <nav class="nav" id="site-nav" aria-label="Main">
           {nav.map((item) => (
             <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
