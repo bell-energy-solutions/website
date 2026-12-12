@@ -1,17 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
-import PhotoSlot from '../components/PhotoSlot.astro';
 import CertifiedBy from '../components/CertifiedBy.astro';
 import { business, credentials, services, serviceArea } from '../data/business';
-import doorway from '../assets/photos/blower-door-single-fan-doorway.jpg';
-import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
 ---
 <Base
   title="Comfortable, Long-Lasting Homes | Bell Energy Solutions"
   description="We help people design comfortable, long-lasting homes, then test the finished work. Based in Spokane, serving Eastern Washington and North Idaho."
 >
   <section class="hero">
-    <div class="container hero-grid">
+    <div class="container" style="position:relative;z-index:1">
       <div>
         <p class="eyebrow">Spokane-based · Eastern Washington &amp; North Idaho</p>
         <h1>Designing comfortable, <span style="white-space:nowrap">long-lasting</span> homes</h1>
@@ -21,7 +18,6 @@ import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
           <a class="btn btn-light" href="/contact/">Request a quote</a>
         </div>
       </div>
-      <PhotoSlot label="Hero: blower door test or job site" image={doorway} alt="A Retrotec blower door fan set up in an exterior doorway during an air leakage test" position="50% 45%" eager />
     </div>
   </section>
 
@@ -69,8 +65,7 @@ import frames from '../assets/photos/retrotec-blower-door-frames.jpg';
   </section>
 
   <section class="section">
-    <div class="container grid-2">
-      <PhotoSlot label="Thermal image or testing equipment" wide image={frames} alt="Retrotec blower door frames with red SmartCloth panels" position="50% 52%" />
+    <div class="container">
       <div>
         <p class="eyebrow">Scheduling</p>
         <h2>Hours and how to reach us</h2>
