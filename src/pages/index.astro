@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import CertifiedBy from '../components/CertifiedBy.astro';
+import HeroDrawing from '../components/HeroDrawing.astro';
 import { business, credentials, services, serviceArea } from '../data/business';
 ---
 <Base
@@ -8,75 +9,80 @@ import { business, credentials, services, serviceArea } from '../data/business';
   description="We help people design comfortable, long-lasting homes, then test the finished work. Based in Spokane, serving Eastern Washington and North Idaho."
 >
   <section class="hero">
-    <div class="container" style="position:relative;z-index:1">
-      <div>
-        <p class="eyebrow">Spokane-based · Eastern Washington &amp; North Idaho</p>
-        <h1>Designing comfortable, <span style="white-space:nowrap">long-lasting</span> homes</h1>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Based in Spokane. Eastern Washington and North Idaho</p>
+        <h1>We help design comfortable, <span style="white-space:nowrap">long-lasting</span> homes, then we test them</h1>
         <p class="lead">We work with builders, architects, engineering firms, and home designers while a house is still on paper. Once it's built, we test it, so nobody has to guess how it turned out.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href={business.phoneHref}>Call {business.phone}</a>
           <a class="btn btn-light" href="/contact/">Request a quote</a>
         </div>
       </div>
+      <HeroDrawing />
     </div>
   </section>
 
   <CertifiedBy />
 
   <section class="section">
-    <div class="container">
+    <div class="container split">
       <div class="section-head">
         <p class="eyebrow">What we do</p>
         <h2>Design help up front, testing at the end</h2>
         <p>Bring us in for one piece or for the whole job. We also produce ERI scores for projects that need one.</p>
       </div>
-      <div class="grid-3">
+      <ul class="service-list">
         {services.map((s) => (
-          <a class="card card-link" href={`/services/${s.slug}/`}>
-            {s.homeowners && <span class="tag">Also for homeowners</span>}
-            <h3>{s.name}</h3>
-            <p>{s.short}</p>
-            <span class="more">Details</span>
-          </a>
+          <li>
+            <a href={`/services/${s.slug}/`}>
+              <span class="service-name">{s.name}</span>
+              <span class="service-desc">
+                {s.short}
+                {s.homeowners && <span class="service-note">Also for homeowners</span>}
+              </span>
+              <svg class="service-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   </section>
 
   <section class="section section-alt">
-    <div class="container grid-2">
+    <div class="container split">
       <div>
         <h2>Our credentials</h2>
-        <ul class="checklist">
+        <ul class="plain-list">
           {credentials.map((c) => <li>{c}</li>)}
         </ul>
       </div>
-      <div>
+      <div class="prose">
         <p class="eyebrow">Who we work with</p>
         <h2>Builders, designers, and homeowners</h2>
         <p>On the design and building side, we stay with a project from the first set of plans to the final test. If your project is in Washington, we can <a href="/services/energy-code-compliance/">help with the energy code</a> as well.</p>
         <p>We also run <a href="/services/commercial-blower-door-testing/">commercial blower door tests</a>, with multi-fan setups for the larger buildings, to help you meet the Washington State Energy Code.</p>
         <p>Homeowners can book a blower door test, a radon test, or thermal imaging directly.</p>
-        <div class="callout">
+        <p class="where">
           <strong>Where we work:</strong> {serviceArea.line}. <a href="/service-area/">See towns</a>
-        </div>
+        </p>
       </div>
     </div>
   </section>
 
   <section class="section">
-    <div class="container">
-      <div>
+    <div class="container split">
+      <div class="section-head">
         <p class="eyebrow">Scheduling</p>
         <h2>Hours and how to reach us</h2>
-        <dl class="spec">
-          <div><dt>Hours</dt><dd>{business.hours}</dd></div>
-          <div><dt>Scheduling</dt><dd>{business.hoursNote}</dd></div>
-          <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
-          <div><dt>Phone</dt><dd><a href={business.phoneHref}>{business.phone}</a></dd></div>
-          <div><dt>Email</dt><dd><a href={`mailto:${business.email}`}>{business.email}</a></dd></div>
-        </dl>
       </div>
+      <dl class="contact-list">
+        <div><dt>Hours</dt><dd>{business.hours}</dd></div>
+        <div><dt>Scheduling</dt><dd>{business.hoursNote}</dd></div>
+        <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
+        <div><dt>Phone</dt><dd><a href={business.phoneHref}>{business.phone}</a></dd></div>
+        <div><dt>Email</dt><dd><a href={`mailto:${business.email}`}>{business.email}</a></dd></div>
+      </dl>
     </div>
   </section>
 </Base>

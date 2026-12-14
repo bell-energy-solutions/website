@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/instrument-sans/wght.css';
+import '@fontsource/ibm-plex-mono/latin-400.css';
 import '../styles/global.css';
 import { Image, getImage } from 'astro:assets';
 import logo from '../assets/logos/bell-energy-solutions-logo.png';
@@ -88,7 +90,7 @@ const isCurrent = (href: string) => {
           <p>Give us a call or send a message. We work {business.hours}, by appointment.</p>
         </div>
         <div class="btn-row">
-          <a class="btn btn-light" href={business.phoneHref}>Call {business.phone}</a>
+          <a class="btn btn-white" href={business.phoneHref}>Call {business.phone}</a>
           <a class="btn btn-light" href="/contact/">Request a quote</a>
         </div>
       </div>
