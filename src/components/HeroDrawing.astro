@@ -1,0 +1,73 @@
+---
+// Home page hero drawing: a house in section, the way it looks in a plan set, with a
+// blower door fan in the doorway. Red marks outside air coming in through leaks.
+// Drawn in code (no photo). It shows how the test works and makes no claims or numbers.
+---
+<figure class="hero-drawing">
+  <svg viewBox="0 0 620 460" aria-hidden="true" focusable="false">
+    <defs>
+      <marker id="arrow-out" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M1 1 9 5 1 9" class="d-line" />
+      </marker>
+      <marker id="arrow-leak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M1 1 9 5 1 9" class="d-leak" />
+      </marker>
+    </defs>
+
+    <!-- Inside of the house, a step lighter than the page -->
+    <path class="d-room" d="M182 246H468V380H182Z" />
+
+    <!-- Ground and slab -->
+    <path class="d-thin" d="M16 380H160M490 380H604" />
+    <path class="d-thin" d="M28 380l-10 12M56 380l-10 12M84 380l-10 12M112 380l-10 12M140 380l-10 12M518 380l-10 12M546 380l-10 12M574 380l-10 12M602 380l-10 12" />
+    <path class="d-line" d="M160 380H490V394H160Z" />
+
+    <!-- Roof -->
+    <path class="d-line" d="M146 240 325 118 504 240" />
+    <path class="d-thin" d="M182 228 325 132 468 228" />
+
+    <!-- Walls: left wall has the doorway, right wall has a window -->
+    <path class="d-line" d="M170 224V292M182 236V292M170 292H182" />
+    <path class="d-line" d="M480 224V268M468 236V268M468 268H480M480 326V380M468 326V380M468 326H480" />
+    <path class="d-thin" d="M474 268V326" />
+
+    <!-- Ceiling, with an attic hatch -->
+    <path class="d-line" d="M182 236H300M344 236H468M182 246H300M344 246H468M300 236V246M344 236V246" />
+
+    <!-- Blower door: panel in the doorway, fan at the bottom -->
+    <path class="d-thin" d="M176 292V318" />
+    <rect class="d-line" x="158" y="318" width="36" height="50" />
+    <path class="d-thin" d="M158 343H194M166 326V360M186 326V360" />
+    <path class="d-line" d="M148 343H52" marker-end="url(#arrow-out)" />
+    <path class="d-thin" d="M148 331H84M148 355H84" />
+
+    <!-- Pressure gauge on its hose -->
+    <path class="d-thin" d="M194 330C214 330 214 304 232 304" />
+    <rect class="d-line" x="232" y="292" width="34" height="24" />
+    <path class="d-thin" d="M240 300H258M240 308H252" />
+
+    <!-- Leaks: outside air coming in -->
+    <path class="d-leak" d="M552 262C520 250 500 262 456 266" marker-end="url(#arrow-leak)" />
+    <path class="d-leak" d="M552 374H456" marker-end="url(#arrow-leak)" />
+    <path class="d-leak" d="M322 164V274" marker-end="url(#arrow-leak)" />
+    <path class="d-leak" d="M96 250C130 240 150 256 200 258" marker-end="url(#arrow-leak)" />
+
+    <!-- Notes -->
+    <g class="d-notes">
+      <text x="16" y="296">Fan in the doorway</text>
+      <text x="16" y="314">pulls air out</text>
+      <text x="232" y="340">Gauge reads</text>
+      <text x="232" y="358">the pressure</text>
+      <text class="d-note-leak" x="436" y="150">Outside air comes in</text>
+      <text class="d-note-leak" x="436" y="168">through the leaks</text>
+    </g>
+
+    <!-- Title block, like the corner of a drawing sheet -->
+    <g class="d-notes">
+      <path class="d-thin" d="M436 412H604V448H436ZM436 430H604" />
+      <text x="444" y="425">Air leakage test</text>
+      <text class="d-note-quiet" x="444" y="443">Section, not to scale</text>
+    </g>
+  </svg>
+  <figcaption>How a blower door test works: a fan in the doorway pulls air out of the house, and we measure how much outside air comes back in through the leaks.</figcaption>
+</figure>
