@@ -13,6 +13,26 @@ export const business = {
   quoteLine: 'Contact us for a quote.',
 };
 
+// Homeowner prices (business-facts.md, owner 2026-12-15). Every price is plus mileage.
+// Say only "plus mileage": the owner does not publish a per-mile rate.
+// Everything else (builders, designers, commercial) is still by quote.
+export type HomeownerPrice = { name: string; dollars: number; slug?: string };
+export const homeownerPrices: HomeownerPrice[] = [
+  { name: 'Blower door test', dollars: 200, slug: 'blower-door-testing' },
+  { name: 'Duct leakage test', dollars: 275 },
+  { name: 'Blower door and duct leakage test combo', dollars: 350 },
+  { name: 'Thermal imaging', dollars: 150, slug: 'thermal-imaging' },
+  { name: 'Radon test', dollars: 225, slug: 'radon-testing' },
+];
+export const priceText = (dollars: number) => `$${dollars} plus mileage`;
+const priceOf = (name: string) => priceText(homeownerPrices.find((p) => p.name === name)!.dollars);
+// One-line versions for the "Pricing" row on the service pages and the common questions.
+export const homeownerPriceLines = {
+  blowerDoor: `For homeowners, a blower door test is ${priceOf('Blower door test')}, or ${priceOf('Blower door and duct leakage test combo')} together with a duct leakage test. For builders, contact us for a quote.`,
+  thermal: `For homeowners, thermal imaging is ${priceOf('Thermal imaging')}. For builders and designers, contact us for a quote.`,
+  radon: `For homeowners, a radon test is ${priceOf('Radon test')}. For a building project, contact us for a quote.`,
+};
+
 export const serviceArea = {
   summary: 'Eastern Washington and North Idaho',
   base: 'Spokane, WA',

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import CertifiedBy from '../components/CertifiedBy.astro';
 import HeroDrawing from '../components/HeroDrawing.astro';
-import { business, credentials, services, serviceArea } from '../data/business';
+import { business, credentials, services, serviceArea, homeownerPrices, priceText } from '../data/business';
 ---
 <Base
   title="Comfortable, Long-Lasting Homes | Bell Energy Solutions"
@@ -70,7 +70,25 @@ import { business, credentials, services, serviceArea } from '../data/business';
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="prices">
+    <div class="container split">
+      <div class="section-head">
+        <p class="eyebrow">For homeowners</p>
+        <h2>Homeowner prices</h2>
+        <p>Every price is plus mileage. For builders, designers, and commercial projects, contact us for a quote.</p>
+      </div>
+      <dl class="contact-list price-list">
+        {homeownerPrices.map((p) => (
+          <div>
+            <dt>{p.slug ? <a href={`/services/${p.slug}/`}>{p.name}</a> : p.name}</dt>
+            <dd>{priceText(p.dollars)}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section section-alt">
     <div class="container split">
       <div class="section-head">
         <p class="eyebrow">Scheduling</p>
@@ -79,7 +97,7 @@ import { business, credentials, services, serviceArea } from '../data/business';
       <dl class="contact-list">
         <div><dt>Hours</dt><dd>{business.hours}</dd></div>
         <div><dt>Scheduling</dt><dd>{business.hoursNote}</dd></div>
-        <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
+        <div><dt>Pricing</dt><dd><a href="#prices">Homeowner prices</a> are listed above. For other work, contact us for a quote.</dd></div>
         <div><dt>Phone</dt><dd><a href={business.phoneHref}>{business.phone}</a></dd></div>
         <div><dt>Email</dt><dd><a href={`mailto:${business.email}`}>{business.email}</a></dd></div>
       </dl>

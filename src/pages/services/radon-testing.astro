@@ -1,6 +1,6 @@
 ---
 import Service from '../../layouts/Service.astro';
-import { serviceArea, business } from '../../data/business';
+import { serviceArea, homeownerPriceLines } from '../../data/business';
 ---
 <Service
   slug="radon-testing"
@@ -19,6 +19,6 @@ import { serviceArea, business } from '../../data/business';
   <dl class="spec" slot="aside" style="margin-top:20px">
     <div><dt>Certification</dt><dd>NRPP certified (National Radon Proficiency Program)</dd></div>
     <div><dt>Area</dt><dd>{serviceArea.line}</dd></div>
-    <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
+    <div><dt>Pricing</dt><dd>{homeownerPriceLines.radon}</dd></div>
   </dl>
 </Service>

@@ -1,6 +1,6 @@
 ---
 import Service from '../../layouts/Service.astro';
-import { serviceArea, business } from '../../data/business';
+import { serviceArea, homeownerPriceLines } from '../../data/business';
 import thermal from '../../assets/photos/thermal-image-comparison.jpg';
 ---
 <Service
@@ -26,6 +26,6 @@ import thermal from '../../assets/photos/thermal-image-comparison.jpg';
   <dl class="spec" slot="aside" style="margin-top:20px">
     <div><dt>Method</dt><dd>Active thermography (infrared imaging)</dd></div>
     <div><dt>Area</dt><dd>{serviceArea.line}</dd></div>
-    <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
+    <div><dt>Pricing</dt><dd>{homeownerPriceLines.thermal}</dd></div>
   </dl>
 </Service>
