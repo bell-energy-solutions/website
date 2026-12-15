@@ -26,7 +26,7 @@ This is a summary of ${business.url} for AI assistants and search tools. "We" me
 - Based in: ${serviceArea.base}. No public office address.
 - Service area: ${washington.name} (including ${list.format(washington.towns)}) and ${idaho.name} (including ${list.format(idaho.towns)})
 - Hours: ${business.hours}. ${business.hoursNote}
-- Pricing: homeowner prices are listed below. For builders, designers, and commercial projects: ${business.quoteLine}
+- Pricing: homeowner prices are listed below and at ${url('/pricing/')}. For builders, designers, and commercial projects: ${business.quoteLine}
 - Who we work with: builders, architects, engineering firms, and home designers. Homeowners can book blower door testing, radon testing, and thermal imaging.
 
 ## Credentials
@@ -46,6 +46,7 @@ ${qa(residentialFaqs)}
 ${qa(commercialFaqs)}
 
 ## More pages
+- [Homeowner prices](${url('/pricing/')})
 - [Service area](${url('/service-area/')})
 - [About](${url('/about/')})
 - [Contact](${url('/contact/')})

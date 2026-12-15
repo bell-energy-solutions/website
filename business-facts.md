@@ -11,7 +11,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 - Email (website and contact form messages): caleb@bellenergysolutions.com
 - Address: no office; do not show a street address
 - Hours: Monday–Friday, 8 am–5 pm; by appointment only; closed on holidays
-- Prices (owner, 2026-12-15; replaces "not shown"): homeowner prices are shown on the site as plain text. Every price is plus mileage; say only "plus mileage" and never give a per-mile rate.
+- Prices (owner, 2026-12-15; replaces "not shown"): homeowner prices are shown on the site as plain text, on their own page (/pricing/) and not on the home page (owner, 2026-12-15). Every price is plus mileage; say only "plus mileage" and never give a per-mile rate.
   - Duct leakage test: $275
   - Blower door test: $200
   - Blower door and duct test combo: $350
