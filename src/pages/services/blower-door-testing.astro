@@ -1,6 +1,6 @@
 ---
 import Service from '../../layouts/Service.astro';
-import { serviceArea, homeownerPriceLines } from '../../data/business';
+import { serviceArea, standardPriceLines } from '../../data/business';
 import doorway from '../../assets/photos/blower-door-single-fan-doorway.jpg';
 import Faq from '../../components/Faq.astro';
 import { residentialFaqs } from '../../data/faqs';
@@ -31,7 +31,7 @@ import { residentialFaqs } from '../../data/faqs';
   <dl class="spec" slot="aside" style="margin-top:20px">
     <div><dt>Certification</dt><dd>Retrotec certified for residential blower door testing</dd></div>
     <div><dt>Area</dt><dd>{serviceArea.line}</dd></div>
-    <div><dt>Pricing</dt><dd>{homeownerPriceLines.blowerDoor}</dd></div>
+    <div><dt>Pricing</dt><dd>{standardPriceLines.blowerDoor}</dd></div>
   </dl>
 
   <Faq slot="faq" faqs={residentialFaqs} />

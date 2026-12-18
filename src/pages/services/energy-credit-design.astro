@@ -1,0 +1,28 @@
+---
+import Service from '../../layouts/Service.astro';
+import { business } from '../../data/business';
+---
+<Service
+  slug="energy-credit-design"
+  title="WSEC Energy Credit Design | Bell Energy Solutions"
+  description="Help choosing Washington State Energy Code (WSEC) energy credits for new homes in Eastern Washington, while the house is still on paper."
+  heading="Energy Credit Design"
+  lead="Help choosing the energy credits a new home needs under the Washington State Energy Code (WSEC), while it's still on paper."
+>
+  <h2>What energy credits are</h2>
+  <p>On top of its basic requirements, the Washington State Energy Code makes a new home earn a set number of energy credits. You earn them by choosing from a list of options, such as a tighter building envelope, more efficient heating and cooling, or more efficient water heating. How many credits you need depends on the size of the home.</p>
+
+  <h2>Where we come in</h2>
+  <p>There's usually more than one way to get to the number. We go through the plans with you and help choose the options that fit the house and the way you build.</p>
+  <p>It's easier to sort out on the plans than at the end of the job, so it's worth calling us early. We offer this on projects in Eastern Washington, alongside our other <a href="/services/energy-code-compliance/">energy code help</a>.</p>
+
+  <h2>We do the testing too</h2>
+  <p>Some options depend on how the finished house tests, air leakage for one. We run the <a href="/services/blower-door-testing/">blower door test</a> ourselves, as a third party.</p>
+
+  <dl class="spec" slot="aside" style="margin-top:20px">
+    <div><dt>Code</dt><dd>Washington State Energy Code (WSEC)</dd></div>
+    <div><dt>For</dt><dd>Builders, architects, engineering firms, home designers</dd></div>
+    <div><dt>Area</dt><dd>Eastern Washington</dd></div>
+    <div><dt>Pricing</dt><dd>{business.quoteLine}</dd></div>
+  </dl>
+</Service>

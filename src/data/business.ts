@@ -13,11 +13,11 @@ export const business = {
   quoteLine: 'Contact us for a quote.',
 };
 
-// Homeowner prices (business-facts.md, owner 2026-12-15). Every price is plus mileage.
+// Standard prices (business-facts.md, owner 2026-12-18). Every price is plus mileage.
 // Say only "plus mileage": the owner does not publish a per-mile rate.
-// Everything else (builders, designers, commercial) is still by quote.
-export type HomeownerPrice = { name: string; dollars: number; slug?: string };
-export const homeownerPrices: HomeownerPrice[] = [
+// They are our standard prices, not "homeowner prices". Work not listed here is by quote.
+export type StandardPrice = { name: string; dollars: number; slug?: string };
+export const standardPrices: StandardPrice[] = [
   { name: 'Blower door test', dollars: 200, slug: 'blower-door-testing' },
   { name: 'Duct leakage test', dollars: 275 },
   { name: 'Blower door and duct leakage test combo', dollars: 350 },
@@ -25,12 +25,14 @@ export const homeownerPrices: HomeownerPrice[] = [
   { name: 'Radon test', dollars: 225, slug: 'radon-testing' },
 ];
 export const priceText = (dollars: number) => `$${dollars} plus mileage`;
-const priceOf = (name: string) => priceText(homeownerPrices.find((p) => p.name === name)!.dollars);
+export const bulkPricingLine =
+  'We do bulk pricing for subdivisions, neighborhoods, and repeat customers. Contact us for a quote.';
+const priceOf = (name: string) => priceText(standardPrices.find((p) => p.name === name)!.dollars);
 // One-line versions for the "Pricing" row on the service pages and the common questions.
-export const homeownerPriceLines = {
-  blowerDoor: `For homeowners, a blower door test is ${priceOf('Blower door test')}, or ${priceOf('Blower door and duct leakage test combo')} together with a duct leakage test. For builders, contact us for a quote.`,
-  thermal: `For homeowners, thermal imaging is ${priceOf('Thermal imaging')}. For builders and designers, contact us for a quote.`,
-  radon: `For homeowners, a radon test is ${priceOf('Radon test')}. For a building project, contact us for a quote.`,
+export const standardPriceLines = {
+  blowerDoor: `Our standard price for a blower door test is ${priceOf('Blower door test')}, or ${priceOf('Blower door and duct leakage test combo')} together with a duct leakage test. ${bulkPricingLine}`,
+  thermal: `Our standard price for thermal imaging is ${priceOf('Thermal imaging')}. ${bulkPricingLine}`,
+  radon: `Our standard price for a radon test is ${priceOf('Radon test')}. ${bulkPricingLine}`,
 };
 
 export const serviceArea = {
@@ -104,6 +106,12 @@ export const services: Service[] = [
     slug: 'energy-code-compliance',
     name: 'Energy Code Compliance',
     short: 'Help getting your project to meet the Washington State Energy Code.',
+    homeowners: false,
+  },
+  {
+    slug: 'energy-credit-design',
+    name: 'Energy Credit Design',
+    short: 'Help choosing the energy credits a new home needs under the Washington State Energy Code.',
     homeowners: false,
   },
   {

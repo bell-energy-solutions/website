@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import PhotoSlot from '../components/PhotoSlot.astro';
 import { credentials, serviceArea } from '../data/business';
 ---
 <Base
@@ -15,14 +14,13 @@ import { credentials, serviceArea } from '../data/business';
   </section>
 
   <section class="section">
-    <div class="container grid-2">
-      <div>
+    <div class="container">
+      <div class="prose">
         <h2>Why we do this</h2>
         <p>A home should feel good to live in, and it should last. Most of what decides that happens early, in the design and in how the building envelope goes together. Once the drywall is up, it's a lot harder to change.</p>
         <p>So we like to get involved while the plans are still being drawn. We work with builders, architects, engineering firms, and home designers on the design. Then, when the home is built, we run the tests, so everyone can see whether it turned out the way it was planned.</p>
         <p>Bell Energy Solutions is owned and run by Caleb. We're based in Spokane and work across {serviceArea.summary}.</p>
       </div>
-      <PhotoSlot label="Owner portrait or team on site" />
     </div>
   </section>
 

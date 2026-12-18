@@ -1,20 +1,20 @@
 ---
-// A photo, or a placeholder until the owner supplies one (business-facts.md: "leave spaces for photos").
+// A photo. With no image it shows nothing: the owner does not want empty or placeholder
+// photo spots on the site (owner, 2026-12-18).
 // Owner photos live in src/assets/photos, resized and stripped of metadata by .site-builder/prep-photo.mjs.
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 
 interface Props {
-  label: string;
   wide?: boolean;
   image?: ImageMetadata;
   alt?: string;
   position?: string;
   eager?: boolean;
 }
-const { label, wide = false, image, alt = '', position = 'center', eager = false } = Astro.props;
+const { wide = false, image, alt = '', position = 'center', eager = false } = Astro.props;
 ---
-{image ? (
+{image && (
   <figure class:list={['photo', { wide }]}>
     <Image
       src={image}
@@ -25,6 +25,4 @@ const { label, wide = false, image, alt = '', position = 'center', eager = false
       style={`object-position: ${position}`}
     />
   </figure>
-) : (
-  <div class:list={['photo-slot', { wide }]} role="presentation" data-photo-needed={label}></div>
 )}

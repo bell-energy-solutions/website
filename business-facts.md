@@ -11,13 +11,15 @@ This file is the single source of truth for the website. Nothing goes on the sit
 - Email (website and contact form messages): caleb@bellenergysolutions.com
 - Address: no office; do not show a street address
 - Hours: Monday–Friday, 8 am–5 pm; by appointment only; closed on holidays
-- Prices (owner, 2026-12-15; replaces "not shown"): homeowner prices are shown on the site as plain text. Every price is plus mileage; say only "plus mileage" and never give a per-mile rate.
+- Prices (owner, 2026-12-18; replaces the 2026-12-15 "homeowner prices" wording): these are "our standard prices", not "homeowner prices". Every price is plus mileage; say only "plus mileage" and never give a per-mile rate.
   - Duct leakage test: $275
   - Blower door test: $200
   - Blower door and duct test combo: $350
   - Thermal imaging: $150
   - Radon test: $225
-  - All other work (builders, designers, commercial, consulting, ERI scores, energy code help): not shown; "Contact us for a quote"
+  - Bulk pricing (owner, 2026-12-18): "We do bulk pricing for subdivisions, neighborhoods, and repeat customers. Contact us for a quote."
+  - Where prices go (owner, 2026-12-18): never on the home page. They live on one page that is not prominent (/pricing/, not in the menu, footer, or home page), meant to be found mainly by search engines and AI assistants; also in /llms.txt.
+  - Work not listed (commercial, consulting, ERI scores, energy code help, energy credit design): not shown; "Contact us for a quote"
 - Testimonials: none. Do not add any.
 
 ## Service area (owner, 2026-10-23; replaces "Spokane County and Kootenai County")
@@ -46,6 +48,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 - Active thermography (thermal imaging)
 - Radon testing
 - Washington State Energy Code compliance help
+- Washington State Energy Code energy credit design, with its own page (owner, 2026-12-18). The owner has not given details yet; the page says only what the code requires in general terms and that we help choose the options.
 
 ## Credentials (exact public wording)
 - Building Science Institute (BSI) Level 2 Verifier
@@ -66,7 +69,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 - Colors: red is the main color; dark blue is secondary. No green (owner, 2026-10-23). Vibrant shades (owner, 2026-10-27): red #d61f2c. Blues match the logo (owner, 2026-12-08): blue #1651d5, deep blue #0b286a, accent blue #1058f8. Header and footer black (#000) to match the logo (2026-12-08).
 - Style: sharp, modern, professional; crisp corners (owner, 2026-10-27)
 - Logo: owner's new logo (owner, 2026-12-08): silver script "B" with blue "Bell Energy Solutions" and "Testing & Design" on solid black. Replaces the earlier blower door fan mark. Header and footer are black so the logo's background blends in (src/assets/logos/bell-energy-solutions-logo.png). At the top of every page the logo is shown without the small 'Testing & Design' line, because it was too small to read there (owner, 2026-12-11; bell-energy-solutions-logo-header.png); the footer keeps the full logo. Browser-tab and phone home-screen icon is the silver "B" on black (public/favicon-32.png, public/apple-touch-icon.png); search engines get the square circle version of the logo (public/logo.png, owner supplied 2026-12-08).
-- Photos: owner supplied 3 (2026-10-23); 2 blower door photos used. Thermal comparison image on the Thermal Imaging page (owner confirmed it's their own photo, 2026-10-23; low resolution, swap for the camera original if available). Home page has no photos (owner, 2026-12-11: removed both the hero photo and the lower equipment photo; the photos stay on the service pages). Furnace/meter photo held (shows another company's labels). Owner supplied 2 more (2026-12-09): a single-fan blower door in a doorway, which replaces the older two-fan doorway photo on the home page, the Blower Door Testing page, and link previews (the two-fan photo stays on the Commercial page only); and a clamp meter in a furnace, on the ERI Scores page. Both cropped to remove the burned-in time and GPS stamp, and the furnace photo cropped to remove a local HVAC company's logo and sticker (owner request). Owner supplied 2 more (2026-10-27): insulated wall cavities on the Energy Code Compliance page (cropped to remove a window company's sticker) and spray-foam-covered ducts on the Consulting & Design page. Leave spaces for more photos.
+- Photos: owner supplied 3 (2026-10-23); 2 blower door photos used. Thermal comparison image on the Thermal Imaging page (owner confirmed it's their own photo, 2026-10-23; low resolution, swap for the camera original if available). Home page has no photos (owner, 2026-12-11: removed both the hero photo and the lower equipment photo; the photos stay on the service pages). Furnace/meter photo held (shows another company's labels). Owner supplied 2 more (2026-12-09): a single-fan blower door in a doorway, which replaces the older two-fan doorway photo on the home page, the Blower Door Testing page, and link previews (the two-fan photo stays on the Commercial page only); and a clamp meter in a furnace, on the ERI Scores page. Both cropped to remove the burned-in time and GPS stamp, and the furnace photo cropped to remove a local HVAC company's logo and sticker (owner request). Owner supplied 2 more (2026-10-27): insulated wall cavities on the Energy Code Compliance page (cropped to remove a window company's sticker) and spray-foam-covered ducts on the Consulting & Design page. No empty or placeholder photo spots (owner, 2026-12-18; replaces "leave spaces for more photos"): a page with no photo shows no photo area.
 - Certification logos on the home page ('Certified by' strip, 2026-10-27): BSI, DOE Zero Energy Ready Home, NRPP, in official colors, never recolored. ENERGY STAR partner mark: owner chose to use a small web copy (2026-10-27) after being told EPA expects the official file from My ENERGY STAR Account; swap in the official file when available.
 - No chat pop-ups
 - Contact form: customers choose the service they need (required) and can share "Plan sets or details" (link or description; owner, 2026-10-25). Direct file upload would need a paid form plan: not set up
