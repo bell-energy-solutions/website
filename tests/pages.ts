@@ -9,6 +9,7 @@ export const pages = [
   '/services/radon-testing/',
   '/services/energy-code-compliance/',
   '/services/design-consulting/',
+  '/services/energy-credit-design/',
   '/pricing/',
   '/service-area/',
   '/about/',

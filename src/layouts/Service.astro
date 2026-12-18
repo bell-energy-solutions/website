@@ -10,7 +10,7 @@ interface Props {
   description: string;
   heading: string;
   lead: string;
-  photo: string;
+  photo?: string; // note for editors: what photo would suit this page
   slug: string;
   image?: ImageMetadata;
   alt?: string;
@@ -18,7 +18,7 @@ interface Props {
   wide?: boolean;
 }
 
-const { title, description, heading, lead, photo, slug, image, alt, position, wide } = Astro.props;
+const { title, description, heading, lead, slug, image, alt, position, wide } = Astro.props;
 const others = services.filter((s) => s.slug !== slug);
 ---
 <Base title={title} description={description}>
@@ -39,8 +39,8 @@ const others = services.filter((s) => s.slug !== slug);
           <a class="btn btn-outline" href="/contact/">Request a quote</a>
         </div>
       </div>
-      <div>
-        <PhotoSlot label={photo} image={image} alt={alt} position={position} wide={wide} />
+      <div class:list={{ "no-photo": !image }}>
+        <PhotoSlot image={image} alt={alt} position={position} wide={wide} />
         <slot name="aside" />
       </div>
     </div>

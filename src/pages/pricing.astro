@@ -1,14 +1,16 @@
 ---
+// Our standard prices. Kept off the home page, the menu and the footer on purpose (owner, 2026-12-18):
+// it is here for search engines and AI assistants, and is listed in the sitemap and /llms.txt.
 import Base from '../layouts/Base.astro';
-import { business, homeownerPrices, priceText } from '../data/business';
+import { business, standardPrices, priceText, bulkPricingLine } from '../data/business';
 ---
 <Base
-  title="Homeowner Prices | Bell Energy Solutions"
-  description="Homeowner prices for blower door testing, duct leakage testing, thermal imaging, and radon testing in Eastern Washington and North Idaho."
+  title="Standard Prices | Bell Energy Solutions"
+  description="Our standard prices for blower door testing, duct leakage testing, thermal imaging, and radon testing in Eastern Washington and North Idaho."
 >
   <section class="page-head">
     <div class="container">
-      <h1>Homeowner prices</h1>
+      <h1>Our standard prices</h1>
       <p class="lead">Every price is plus mileage.</p>
     </div>
   </section>
@@ -16,7 +18,7 @@ import { business, homeownerPrices, priceText } from '../data/business';
   <section class="section">
     <div class="container" style="max-width:800px;margin-left:max(0px, calc((100% - var(--max)) / 2))">
       <dl class="contact-list price-list">
-        {homeownerPrices.map((p) => (
+        {standardPrices.map((p) => (
           <div>
             <dt>{p.slug ? <a href={`/services/${p.slug}/`}>{p.name}</a> : p.name}</dt>
             <dd>{priceText(p.dollars)}</dd>
@@ -24,8 +26,8 @@ import { business, homeownerPrices, priceText } from '../data/business';
         ))}
       </dl>
 
-      <h2 style="margin-top:48px">Builders and commercial projects</h2>
-      <p>For builders, designers, and commercial projects, contact us for a quote.</p>
+      <h2 style="margin-top:48px">Bulk pricing</h2>
+      <p>{bulkPricingLine}</p>
       <div class="btn-row" style="margin-top:24px">
         <a class="btn btn-primary" href={business.phoneHref}>Call {business.phone}</a>
         <a class="btn btn-outline" href="/contact/">Request a quote</a>

@@ -1,7 +1,7 @@
 // Common questions shown on the blower door pages (visible text plus FAQPage structured data)
 // and in /llms.txt. Every answer restates a fact from business-facts.md or from the page it sits on.
 // Don't add "best" or "#1 rated" style claims here: nothing in business-facts.md backs them.
-import { business, serviceArea, credentials, homeownerPriceLines } from './business';
+import { business, serviceArea, credentials, standardPriceLines } from './business';
 
 export type Faq = {
   q: string;
@@ -43,7 +43,8 @@ export const residentialFaqs: Faq[] = [
   },
   {
     q: 'How much does a blower door test cost?',
-    a: homeownerPriceLines.blowerDoor,
+    a: standardPriceLines.blowerDoor,
+    more: { href: '/pricing/', label: 'See our standard prices' },
   },
   {
     q: 'How do I schedule a blower door test?',
