@@ -5,7 +5,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 
 ## Business
 - Name: Bell Energy Solutions
-- Owner / contact person: Caleb
+- Owner / contact person: Caleb. Internal only: never name the owner, or say who owns the business, anywhere on the website (owner, 2026-12-21). The email address is the one exception until the owner supplies another
 - Web address: bellenergysolutions.com
 - Phone: 509-903-6458 (work phone; owner, 2026-12-03; replaces 971-340-7390)
 - Email (website and contact form messages): caleb@bellenergysolutions.com
@@ -66,7 +66,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 ## Look, feel, and rules
 - Tone: professional and technical, but a little more human and warm (owner, 2026-10-25): talk about helping people, not just services. In body text say "we / us / our" instead of "Bell Energy Solutions" (owner, 2026-10-27); keep the name in page titles, logo, headings that introduce the business, and structured data
 - Confident wording (owner, 2026-12-21): say what we do plainly. No hedging ("usually", "can help", "if you need one") and no extra qualifiers on a customer list: stop at "home designers", not "home designers who need a test on a project". Keep technical limits that are true.
-- Voice (owner, 2026-12-09): the site must read like a person wrote it, professional and friendly, not like AI. Write the way the owner would talk to a builder or a homeowner: plain words, "you" and "we", say what actually happens on a job, mix short and longer sentences. Avoid slogans, three-part lists used for rhythm, stock phrases ("at the heart of", "show the results", "peace of mind"), and repeating the full customer list on every page. Don't pad a thin page with filler; ask the owner for real details instead. The owner's first name may appear on the About page ("owned and run by Caleb").
+- Voice (owner, 2026-12-09): the site must read like a person wrote it, professional and friendly, not like AI. Write the way the owner would talk to a builder or a homeowner: plain words, "you" and "we", say what actually happens on a job, mix short and longer sentences. Avoid slogans, three-part lists used for rhythm, stock phrases ("at the heart of", "show the results", "peace of mind"), and repeating the full customer list on every page. Don't pad a thin page with filler; ask the owner for real details instead.
 - Colors: red is the main color; dark blue is secondary. No green (owner, 2026-10-23). Vibrant shades (owner, 2026-10-27): red #d61f2c. Blues match the logo (owner, 2026-12-08): blue #1651d5, deep blue #0b286a, accent blue #1058f8. Header and footer black (#000) to match the logo (2026-12-08).
 - Style: sharp, modern, professional; crisp corners (owner, 2026-10-27)
 - Logo: owner's new logo (owner, 2026-12-08): silver script "B" with blue "Bell Energy Solutions" and "Testing & Design" on solid black. Replaces the earlier blower door fan mark. Header and footer are black so the logo's background blends in (src/assets/logos/bell-energy-solutions-logo.png). At the top of every page the logo is shown without the small 'Testing & Design' line, because it was too small to read there (owner, 2026-12-11; bell-energy-solutions-logo-header.png); the footer keeps the full logo. Browser-tab and phone home-screen icon is the silver "B" on black (public/favicon-32.png, public/apple-touch-icon.png); search engines get the square circle version of the logo (public/logo.png, owner supplied 2026-12-08).

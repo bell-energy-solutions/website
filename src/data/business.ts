@@ -3,7 +3,6 @@
 
 export const business = {
   name: 'Bell Energy Solutions',
-  owner: 'Caleb',
   url: 'https://bellenergysolutions.com',
   phone: '509-903-6458',
   phoneHref: 'tel:+15099036458',
