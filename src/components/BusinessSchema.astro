@@ -21,7 +21,7 @@ const schema = {
     'Bell Energy Solutions helps people design comfortable, long-lasting homes, then tests the finished work as a third party. Blower door testing for homes and commercial buildings, thermal imaging, radon testing, Washington State Energy Code help, and ERI scores.',
   areaServed: [
     { '@type': 'AdministrativeArea', name: 'Eastern Washington' },
-    { '@type': 'AdministrativeArea', name: 'North Idaho' },
+    { '@type': 'AdministrativeArea', name: 'Northern Idaho' },
     ...serviceArea.regions.flatMap((r) => r.towns.map((t) => ({ '@type': 'City', name: `${t}, ${r.state}` }))),
   ],
   openingHoursSpecification: [
