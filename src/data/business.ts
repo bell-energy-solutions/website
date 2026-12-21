@@ -36,9 +36,9 @@ export const standardPriceLines = {
 };
 
 export const serviceArea = {
-  summary: 'Eastern Washington and North Idaho',
+  summary: 'Eastern Washington and Northern Idaho',
   base: 'Spokane, WA',
-  line: 'Eastern Washington and North Idaho, based in Spokane',
+  line: 'Eastern Washington and Northern Idaho',
   // Example towns (owner-approved); the service area is the two regions, not only these towns.
   regions: [
     {
@@ -47,7 +47,7 @@ export const serviceArea = {
       towns: ['Spokane', 'Spokane Valley', 'Liberty Lake', 'Cheney', 'Airway Heights', 'Mead', 'Deer Park'],
     },
     {
-      name: 'North Idaho',
+      name: 'Northern Idaho',
       state: 'ID',
       towns: ["Coeur d'Alene", 'Post Falls', 'Hayden', 'Rathdrum'],
     },
@@ -105,13 +105,13 @@ export const services: Service[] = [
   {
     slug: 'energy-code-compliance',
     name: 'Energy Code Compliance',
-    short: 'Help getting your project to meet the Washington State Energy Code.',
+    short: 'We get your project to meet the Washington State Energy Code.',
     homeowners: false,
   },
   {
     slug: 'energy-credit-design',
     name: 'Energy Credit Design',
-    short: 'Help choosing the energy credits a new home needs under the Washington State Energy Code.',
+    short: 'The most cost-effective and energy-efficient way for your new home to meet the Washington State Energy Code.',
     homeowners: false,
   },
   {

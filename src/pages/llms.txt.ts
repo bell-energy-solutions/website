@@ -14,7 +14,7 @@ const qa = (faqs: Faq[]) =>
 
 const body = `# ${business.name}
 
-> ${business.name} is a Spokane-based company serving ${serviceArea.summary}. We help people design comfortable, long-lasting homes through consulting, design, and third-party testing, including blower door (air leakage) testing for homes and commercial buildings.
+> ${business.name} serves ${serviceArea.summary}. We help people design comfortable, long-lasting homes through consulting, design, and third-party testing, including blower door (air leakage) testing for homes and commercial buildings.
 
 This is a summary of ${business.url} for AI assistants and search tools. "We" means ${business.name}.
 
