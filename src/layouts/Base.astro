@@ -2,9 +2,9 @@
 import '@fontsource-variable/instrument-sans/wght.css';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import '../styles/global.css';
-import { Image, getImage } from 'astro:assets';
-import logo from '../assets/logos/bell-energy-solutions-logo.png';
-import headerLogo from '../assets/logos/bell-energy-solutions-logo-header.png';
+import { getImage } from 'astro:assets';
+import logo from '../assets/logos/bell-energy-solutions-logo.svg';
+import headerLogo from '../assets/logos/bell-energy-solutions-logo-header.svg';
 import BusinessSchema from '../components/BusinessSchema.astro';
 import heroPhoto from '../assets/photos/blower-door-single-fan-doorway.jpg';
 import { business, credentials, services } from '../data/business';
@@ -63,7 +63,7 @@ const isCurrent = (href: string) => {
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href="/"><Image src={headerLogo} alt={business.name} height={84} widths={[250, 500, 750]} sizes="245px" class="brand-logo" loading="eager" /></a>
+        <a class="brand" href="/"><img src={headerLogo.src} alt={business.name} width="245" height="84" class="brand-logo" /></a>
         <nav class="nav" id="site-nav" aria-label="Main">
           {nav.map((item) => (
             <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
@@ -100,7 +100,7 @@ const isCurrent = (href: string) => {
       <div class="container">
         <div class="footer-grid">
           <div>
-            <Image src={logo} alt={business.name} width={260} widths={[260, 520]} sizes="260px" class="footer-logo" />
+            <img src={logo.src} alt={business.name} width="260" height="89" class="footer-logo" loading="lazy" />
             <p>We help people design comfortable, long-lasting homes, then test the finished work as a third party. We test commercial buildings too.</p>
             <p><a href={business.phoneHref}>{business.phone}</a><br /><a href={`mailto:${business.email}`}>{business.email}</a></p>
           </div>
