@@ -88,6 +88,7 @@ p { margin: 0 0 16px; }
 .hero { background: var(--navy-deep); color: #fff; padding: 64px 0; }
 .hero h1 { color: #fff; font-size: clamp(2.25rem, 3.7vw, 3.25rem); line-height: 1.08; }
 .hero .lead { font-size: 1.2rem; color: #d5ddec; max-width: 34rem; margin-bottom: 32px; }
+.hero .lead:has(+ .lead) { margin-bottom: 16px; }
 .hero .eyebrow { color: #b4c2e0; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .hero-drawing { margin: 0; }

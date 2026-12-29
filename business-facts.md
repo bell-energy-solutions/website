@@ -25,6 +25,7 @@ This file is the single source of truth for the website. Nothing goes on the sit
 ## Service area (owner, 2026-10-23; replaces "Spokane County and Kootenai County")
 - Eastern Washington and Northern Idaho
 - Say "Serving Eastern Washington and Northern Idaho". Do not say "based in Spokane" on the pages (owner, 2026-12-21). True but only stated in /llms.txt: based in Spokane, WA; still no street address shown
+- Home page names Spokane for search (owner, 2026-12-29): title "Blower Door Testing in Spokane", a visible line "We do blower door testing in Spokane, for homes and commercial buildings.", and the meta description. Still no "based in Spokane"
 - Towns to name as examples (approved 2026-10-22): Spokane, Spokane Valley, Liberty Lake, Cheney, Airway Heights, Mead, Deer Park (Eastern Washington); Coeur d'Alene, Post Falls, Hayden, Rathdrum (Northern Idaho)
 
 ## Customers
