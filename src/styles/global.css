@@ -54,7 +54,7 @@ p { margin: 0 0 16px; }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 96px; }
 .brand { color: #fff; text-decoration: none; font-weight: 600; font-size: 1.15rem; display: flex; align-items: center; gap: 12px; }
 .brand:hover { color: #fff; }
-.brand-logo { flex: 0 0 auto; display: block; height: 84px; width: auto; }
+.brand-logo { flex: 0 0 auto; display: block; height: 84px; width: auto; object-fit: contain; object-position: left center; }
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav a { color: #d5dae3; text-decoration: none; padding: 12px; border-radius: var(--radius); font-size: 0.95rem; font-weight: 500; transition: color 150ms var(--ease), background-color 150ms var(--ease); }
 .nav a:hover, .nav a[aria-current="page"] { color: #fff; background: rgba(255,255,255,0.08); }
